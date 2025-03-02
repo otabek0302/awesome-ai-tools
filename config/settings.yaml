@@ -1,0 +1,10 @@
+ai_tools:
+  categories:
+    - coding
+    - images
+    - text
+    - video
+    - chat
+    - extensions
+  default_plan: 'free'
+  default_category: 'coding'
