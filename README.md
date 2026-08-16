@@ -62,6 +62,7 @@ AI-powered tools for video generation, editing, and enhancement.
 |---------------------------------------|--------------------------------------------------|--------|-----------|-------------|
 | [Runway](https://runwayml.com)        | [Basic](https://runwayml.com/pricing) (12 \$/m) | No     | Yes       | No          |
 | [Synthesia](https://www.synthesia.io) | [Starter](https://www.synthesia.io/pricing) (30 \$/m) | No | No | No |
+| [videos.social](https://videos.social/?utm_source=otabek0302-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) | [Packs](https://videos.social/pricing/) (from 10 \$) | No | Yes | No |
 | [Pika](https://pika.art)              | Free during beta                                | No     | Yes       | No          |
 
 ---
